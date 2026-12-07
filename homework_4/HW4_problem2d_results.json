@@ -1,0 +1,28 @@
+{
+  "B": 1000,
+  "bootstrap_seed": 42,
+  "forest_seed": 42,
+  "n_estimators": 500,
+  "resampling": "ordinary pairs bootstrap; full model refit in every sample",
+  "ci_method": "percentile",
+  "plugin_att": 934.0515455439887,
+  "bootstrap_mean": 920.271643583395,
+  "bootstrap_se": 803.2336144562346,
+  "percentile_ci": [
+    -366.8951719270232,
+    2852.3299123232086
+  ],
+  "normal_ci": [
+    -640.2863387902311,
+    2508.3894298782084
+  ],
+  "basic_ci": [
+    -984.2268212352312,
+    2234.9982630150007
+  ],
+  "stored_tutorial_att": 1300.9807431649592,
+  "stored_tutorial_ci": [
+    -321.711685594659,
+    2923.673171924577
+  ]
+}

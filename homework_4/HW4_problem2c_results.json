@@ -1,0 +1,14 @@
+{
+  "plugin_att": 934.0515455439887,
+  "crossfit_plugin_att": 1085.3404537748204,
+  "aiptw_att": 1295.9085019166787,
+  "aiptw_se": 828.5827787436995,
+  "n": 2675,
+  "n_treated": 185,
+  "n_control": 2490,
+  "stored_tutorial_att": 1300.9807431649592,
+  "stored_tutorial_halfwidth": 1622.6924287596182,
+  "sklearn": "1.7.2",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3"
+}
